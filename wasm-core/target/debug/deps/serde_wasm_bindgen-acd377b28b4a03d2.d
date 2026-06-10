@@ -1,0 +1,9 @@
+C:\Users\frede\Downloads\spectral-minisite\wasm-core\target\debug\deps\serde_wasm_bindgen-acd377b28b4a03d2.d: C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\lib.rs C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\de.rs C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\error.rs C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\ser.rs C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\../README.md
+
+C:\Users\frede\Downloads\spectral-minisite\wasm-core\target\debug\deps\libserde_wasm_bindgen-acd377b28b4a03d2.rmeta: C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\lib.rs C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\de.rs C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\error.rs C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\ser.rs C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\../README.md
+
+C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\lib.rs:
+C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\de.rs:
+C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\error.rs:
+C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\ser.rs:
+C:\Users\frede\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-wasm-bindgen-0.4.5\src\../README.md:
