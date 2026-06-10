@@ -1,2 +1,4 @@
 node_modules/
 .next/
+/wasm-core/pkg/
+/wasm-core/target/

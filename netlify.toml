@@ -1,0 +1,12 @@
+[build]
+  # Executes the unified build script to handle Rust/WASM compilation before frontend build
+  command = "chmod +x ./build.sh && ./build.sh"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "24.16.0"
+  NEXT_USE_NETLIFY_EDGE = "true"
+
+[[plugins]]
+  # Handles Next.js edge runtime, dynamic SSR, and API routing seamlessly
+  package = "@netlify/plugin-nextjs"
